@@ -235993,7 +235993,7 @@ A.bSr.prototype={
 $2(a,b){return new A.aI(a,A.ab(b),t.mT)},
 $S:1329}
 A.e_T.prototype={
-$1(a){var s,r=$.OF?"heygo_demo_en":"heygo_demo"
+$1(a){var s,r=$.OF?"heygo_demo_en2":"heygo_demo"
 r=A.efC(r,null,new A.an9(A.cY("sqlite3.wasm",0,null),A.cY("drift_worker.js",0,null)))
 s=new A.EI(r)
 a.dU(s.gjD())
