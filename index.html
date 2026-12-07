@@ -3,6 +3,11 @@
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <script>
+// Drop any old Flutter service worker + caches so visitors always get the latest build.
+try{navigator.serviceWorker&&navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});}catch(e){}
+try{window.caches&&caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})});}catch(e){}
+</script>
+<script>
 // Demo: disable Web Bluetooth so the app never opens a device pairing prompt.
 try{Object.defineProperty(Navigator.prototype,'bluetooth',{get:function(){return undefined},configurable:true});}catch(e){}
 try{Object.defineProperty(navigator,'bluetooth',{value:undefined,configurable:true});}catch(e){}
